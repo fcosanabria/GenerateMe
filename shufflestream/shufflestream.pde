@@ -42,7 +42,7 @@ void setup() {
   if(isImage) {
     PImage img = loadImage(filename);
     processImage(img);
-    size(img.width,img.height);
+    surface.setSize(img.width, img.height);
     image(img,0,0);
   } else {
     try {

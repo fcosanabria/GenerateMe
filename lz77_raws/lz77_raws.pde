@@ -22,9 +22,11 @@ final static int DECOMPRESS = 1;
 final static int SMALL = 0;
 final static int LARGE = 1;
 
+void settings() {
+  size(100, 100);
+}
+
 void setup() {
-  size(100,100);
-  
   int dictsize, aheadsize;
   if(type == LARGE) {
     compress_factor = constrain(compress_factor,0,8);

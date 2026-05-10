@@ -232,7 +232,7 @@ void setup() {
     newh = (int)(max_display_size / ratio);
   }
 
-  size(neww, newh);
+  surface.setSize(neww, newh);
 
   bufw = new color[img.width];
   bufh = new color[img.height];

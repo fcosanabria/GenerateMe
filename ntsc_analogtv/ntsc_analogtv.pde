@@ -78,9 +78,12 @@ Reception rec2; // noise
 
 String sessionid;
 
+void settings() {
+  size(W, 3*W/4);
+}
+
 void setup() {
   sessionid = hex((int)random(0xffff),4);
-  size(W,3*W/4);
   background(0);
   noStroke();
   

@@ -89,9 +89,9 @@ void setup() {
   OW = (int)(img.width*output_image_scale);
   OH = (int)(img.height*output_image_scale);
 
-  frameRate=1000;
+  frameRate(1000);
   noLoop();
-  size(OW, OH);
+  surface.setSize(OW, OH);
 
   img.resize(SW, SH);
 

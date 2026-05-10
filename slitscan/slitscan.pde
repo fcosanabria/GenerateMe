@@ -63,7 +63,7 @@ void setup() {
     newh = (int)(max_display_size / ratio);
   }
 
-  size(neww,newh);
+  surface.setSize(neww, newh);
  
   for(int i=0;i<32;i++) {
     ft[0][i] = pow(2.0,i);

@@ -28,6 +28,10 @@ PGraphics buffer;
 
 String sessionid;
 
+void settings() {
+  size(max_display_size, max_display_size);
+}
+
 void setup() {
   sessionid = hex((int)random(0xffff), 4);
   buffer = createGraphics(image_size, image_size);
@@ -36,8 +40,6 @@ void setup() {
   buffer.smooth(8);
   buffer.background(0);
   buffer.endDraw();
-
-  size(max_display_size, max_display_size);
 
   reinit();
   processImage();

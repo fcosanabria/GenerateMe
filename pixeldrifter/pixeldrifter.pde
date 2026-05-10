@@ -58,7 +58,7 @@ void setup() {
     newh = (int)(max_display_size / ratio);
   }
 
-  size(neww,newh);
+  surface.setSize(neww, newh);
   
   scale = abs(scale);
   acho_step = 256.0 / iteration_no;

@@ -71,7 +71,7 @@ void setup() {
     newh = (int)(max_display_size / ratio);
   }
 
-  size(neww, newh);
+  surface.setSize(neww, newh);
 
   for (int i=0; i<pattern_length; i++) {
     String suf = nf(i+pattern_init, pattern_size);

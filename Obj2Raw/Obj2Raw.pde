@@ -56,9 +56,12 @@ int datacnt = 0;
 
 String sessionid;
 
+void settings() {
+  size(960, 960, P3D);
+}
+
 void setup() {
   sessionid = hex((int)random(0xffff), 4);
-  size(960, 960, P3D);
   smooth(8);
   shapeMode(CORNER);
 
